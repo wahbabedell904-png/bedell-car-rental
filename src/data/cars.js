@@ -1,0 +1,141 @@
+const cars = [
+    {
+      id: 1,
+      name: "Toyota Camry",
+      brand: "Toyota",
+      type: "Sedan",
+      transmission: "Automatic",
+      fuel: "Petrol",
+      seats: 5,
+      price: 75,
+      year: 2024,
+      mileage: "15 km/l",
+      engine: "2.5L",
+      image:
+        "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=800",
+      features: [
+        "Air Conditioning",
+        "Bluetooth",
+        "Rear Camera",
+        "Cruise Control",
+        "GPS Navigation",
+      ],
+    },
+  
+    {
+      id: 2,
+      name: "BMW X5",
+      brand: "BMW",
+      type: "SUV",
+      transmission: "Automatic",
+      fuel: "Diesel",
+      seats: 7,
+      price: 150,
+      year: 2024,
+      mileage: "12 km/l",
+      engine: "3.0L Turbo",
+      image:
+        "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800",
+      features: [
+        "Leather Seats",
+        "Panoramic Sunroof",
+        "GPS Navigation",
+        "Parking Sensors",
+        "Bluetooth",
+      ],
+    },
+  
+    {
+      id: 3,
+      name: "Mercedes C-Class",
+      brand: "Mercedes",
+      type: "Luxury",
+      transmission: "Automatic",
+      fuel: "Petrol",
+      seats: 5,
+      price: 180,
+      year: 2025,
+      mileage: "13 km/l",
+      engine: "2.0L Turbo",
+      image:
+        "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800",
+      features: [
+        "Premium Audio",
+        "Leather Interior",
+        "Ambient Lighting",
+        "Wireless Charging",
+        "Bluetooth",
+      ],
+    },
+  
+    {
+      id: 4,
+      name: "Honda CR-V",
+      brand: "Honda",
+      type: "SUV",
+      transmission: "Automatic",
+      fuel: "Petrol",
+      seats: 5,
+      price: 95,
+      year: 2024,
+      mileage: "16 km/l",
+      engine: "2.4L",
+      image:
+        "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800",
+      features: [
+        "Rear Camera",
+        "Bluetooth",
+        "Apple CarPlay",
+        "Android Auto",
+        "Cruise Control",
+      ],
+    },
+  
+    {
+      id: 5,
+      name: "Ford Transit",
+      brand: "Ford",
+      type: "Van",
+      transmission: "Manual",
+      fuel: "Diesel",
+      seats: 12,
+      price: 120,
+      year: 2023,
+      mileage: "11 km/l",
+      engine: "2.2L Diesel",
+      image:
+        "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800",
+      features: [
+        "Large Cargo Space",
+        "Air Conditioning",
+        "Bluetooth",
+        "USB Charging",
+        "Parking Sensors",
+      ],
+    },
+  
+    {
+      id: 6,
+      name: "Tesla Model 3",
+      brand: "Tesla",
+      type: "Luxury",
+      transmission: "Automatic",
+      fuel: "Electric",
+      seats: 5,
+      price: 220,
+      year: 2025,
+      mileage: "500 km Range",
+      engine: "Electric Motor",
+      image:
+        "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=800",
+      features: [
+        "Autopilot",
+        "Touchscreen Display",
+        "Wireless Charging",
+        "Premium Sound",
+        "360° Camera",
+      ],
+    },
+  ];
+  
+  export default cars;
